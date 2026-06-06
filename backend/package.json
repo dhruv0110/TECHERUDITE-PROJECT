@@ -1,0 +1,22 @@
+{
+  "name": "inventory-backend",
+  "version": "1.0.0",
+  "description": "Product Inventory System Backend",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seeders/categorySeeder.js"
+  },
+  "keywords": ["inventory", "express", "mongodb"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express-validator": "^7.2.0"
+  }
+}
